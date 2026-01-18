@@ -1,0 +1,78 @@
+.store-cont{
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.sheader{
+    background-color: rgba(0, 0, 0,0.86);
+    color: white;
+    height: 50px;
+    position: sticky;
+    top: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+
+#isearch{
+    display: block;
+    width: 70%;
+    padding: .375rem .75rem;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--bs-body-color);
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-color: white;
+    background-clip: padding-box;
+    border: var(--bs-border-width) solid var(--bs-border-color);
+    border-radius: var(--bs-border-radius);
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+    color: black;
+    font-size: medium;
+    z-index: 1000;
+}
+
+#isearch::placeholder{
+    color: black;
+    padding-left: 20px;
+    font-size: medium;
+
+}
+
+.icon{
+    filter: invert(100%);
+    width: 25px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.search-auto-fill {
+    position: absolute;
+    top: 50px; 
+    width: 70%; 
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    max-height: 200px;
+    overflow-y: auto;
+    z-index: 1001; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.search-auto-fill div {
+    padding: 10px;
+    cursor: pointer;
+    color: black;
+}
+
+.search-auto-fill div:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+}

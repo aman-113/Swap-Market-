@@ -1,0 +1,11 @@
+.Not_found_cont {
+    width: 100;
+    height: calc(100vh - 120px);
+    background-image: url("../../public/not_found.avif");
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.Not_found_text{
+    margin: auto;
+}

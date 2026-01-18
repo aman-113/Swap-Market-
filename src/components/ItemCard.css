@@ -1,0 +1,96 @@
+.product-card {
+  width: 300px;
+  height: 270px; 
+  margin: 20px;
+  background-color: white;
+  border-radius: 3px;
+  border: rgb(143, 143, 143) solid 0.1px;
+  overflow: hidden;
+  
+}
+
+.product-card:hover{
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.img_part{
+  width: 95%;
+  height: 60%;
+  margin: auto;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  margin-top: 5px;
+  background-color: rgb(244, 244, 244);
+}
+
+.text_part{
+  width: 90%;
+  height: 20%;
+  margin: auto;
+}
+
+.text_part > p {
+  height: 30%;
+  padding-top: 5px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis; 
+}
+
+.text_part > h3 {
+  height: 40%;
+  padding-top: 5px;
+  white-space: nowrap;  
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+.button-6 {
+    align-items: center;
+    background-color: #000000e0;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: .25rem;
+    box-shadow: rgba(0, 0, 0, 0.02) 0 1px 3px 0;
+    box-sizing: border-box;
+    color: rgba(255, 255, 255, 0.85);
+    cursor: pointer;
+    display: inline-flex;
+    font-family: system-ui,-apple-system,system-ui,"Helvetica Neue",Helvetica,Arial,sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    justify-content: center;
+    line-height: 1.25;
+    margin: 5px;
+    height: 30px;
+    padding: calc(.875rem - 1px) calc(1.5rem - 1px);
+    position: relative;
+    text-decoration: none;
+    transition: all 250ms;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+    vertical-align: baseline;
+    width: auto;
+    z-index: 0;
+  }
+  
+  .button-6:hover,
+  .button-6:focus {
+    border-color: rgba(0, 0, 0, 0.15);
+    box-shadow: rgba(0, 0, 0, 0.1) 0 4px 12px;
+    color: white;
+  }
+  
+  .button-6:hover {
+    transform: translateY(-1px);
+  }
+  
+  .button-6:active {
+    background-color: #F0F0F1;
+    border-color: rgba(0, 0, 0, 0.15);
+    box-shadow: rgba(0, 0, 0, 0.06) 0 2px 4px;
+    color: rgba(0, 0, 0, 0.65);
+    transform: translateY(0);
+  }

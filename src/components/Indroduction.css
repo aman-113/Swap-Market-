@@ -1,0 +1,78 @@
+header {
+    background-color: #d9f0e7;
+    text-align: center;
+    padding: 2rem 0;
+}
+
+.banner h1 {
+    font-size: 2.5rem;
+    color: #2a9d8f;
+    margin-bottom: 0.5rem;
+}
+
+.banner p {
+    font-size: 1.25rem;
+    color: #264653;
+    margin-bottom: 1.5rem;
+}
+
+.cta-button {
+    background-color: #2a9d8f;
+    color: white;
+    padding: 0.75rem 2rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+.cta-button:hover {
+    background-color: #21867a;
+}
+
+.how-it-works {
+    text-align: center;
+    padding: 3rem 0;
+    background-color: #fefefe;
+}
+
+.how-it-works h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #264653;
+}
+
+.steps {
+    display: flex;
+    justify-content: space-around;
+    padding: 0 2rem;
+}
+
+.step {
+    text-align: center;
+    max-width: 300px;
+}
+
+.step img {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 1rem;
+}
+
+.step h3 {
+    font-size: 1.5rem;
+    color: #2a9d8f;
+    margin-bottom: 0.5rem;
+}
+
+.step p {
+    font-size: 1rem;
+    color: #555;
+}
+
+footer {
+    background-color: #264653;
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+}
